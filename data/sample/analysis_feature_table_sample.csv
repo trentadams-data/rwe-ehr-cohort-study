@@ -1,0 +1,201 @@
+patient_id,exposure_group,glp1_initiator,index_date,index_medication,age_at_index,sex,race,ethnicity,region,insurance_type,socioeconomic_risk_score,baseline_bmi,baseline_hba1c,baseline_ldl,baseline_egfr,baseline_sbp,baseline_dbp,comorbid_hypertension,comorbid_obesity,comorbid_ckd,comorbid_cvd,comorbid_depression,baseline_encounter_count,followup_hba1c,hba1c_change_12m,achieved_hba1c_under_7,ed_visit_12m,hospitalization_12m,medication_discontinuation_12m,time_to_discontinuation_days,censoring_flag,lost_to_followup,missing_followup_hba1c
+SYN-PT-000000000,NON_GLP1_INITIATOR,0,2019-11-15,DPP-4 inhibitor,46,Female,Other / Multiracial,Not Hispanic or Latino,Northeast,Commercial,0.729,42.5,8.7,64.0,94.0,104.0,83.0,0,1,0,1,0,4,6.8,-1.9,1.0,0,0,1,205.0,0,0,0
+SYN-PT-000000003,NON_GLP1_INITIATOR,0,2019-10-23,Metformin,58,Male,White,Not Hispanic or Latino,Midwest,Commercial,0.658,28.3,6.1,93.0,80.0,143.0,63.0,0,0,0,0,0,3,7.0,0.9,0.0,0,0,1,44.0,0,0,0
+SYN-PT-000000006,GLP1_INITIATOR,1,2019-08-09,GLP-1 receptor agonist,46,Female,Black,Hispanic or Latino,West,Commercial,0.626,29.7,9.1,130.0,92.0,117.0,65.0,1,0,0,0,0,6,8.7,-0.4,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000009,NON_GLP1_INITIATOR,0,2020-01-22,SGLT2 inhibitor,65,Female,Black,Not Hispanic or Latino,South,Medicare,0.55,35.8,8.5,128.0,102.0,117.0,89.0,1,1,0,0,0,2,8.6,0.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000010,NON_GLP1_INITIATOR,0,2019-10-25,Metformin,42,Female,White,Not Hispanic or Latino,Midwest,Commercial,0.284,30.2,7.6,70.0,106.0,132.0,67.0,0,1,0,0,1,6,7.6,0.0,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000011,GLP1_INITIATOR,1,2019-09-19,GLP-1 receptor agonist,66,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.28,34.9,7.7,93.0,45.0,114.0,73.0,0,1,1,0,1,1,7.6,-0.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000012,NON_GLP1_INITIATOR,0,2019-10-17,SGLT2 inhibitor,49,Female,Other / Multiracial,Not Hispanic or Latino,South,Self-pay / Uninsured,0.67,25.3,6.4,65.0,92.0,111.0,72.0,0,0,0,0,0,2,5.6,-0.8,1.0,0,0,1,365.0,0,0,0
+SYN-PT-000000025,NON_GLP1_INITIATOR,0,2020-03-11,Insulin,65,Female,White,Hispanic or Latino,West,Self-pay / Uninsured,0.523,26.1,10.3,118.0,92.0,110.0,97.0,1,0,0,0,0,4,9.3,-1.0,0.0,0,0,1,17.0,0,0,0
+SYN-PT-000000033,GLP1_INITIATOR,1,2019-10-21,GLP-1 receptor agonist,48,Male,White,Not Hispanic or Latino,Northeast,Medicare,0.397,29.7,8.4,135.0,92.0,127.0,72.0,0,0,0,0,0,1,,,,0,0,1,287.0,0,0,1
+SYN-PT-000000036,GLP1_INITIATOR,1,2019-07-23,GLP-1 receptor agonist,68,Female,White,Not Hispanic or Latino,West,Medicaid,0.415,34.3,8.7,106.0,79.0,121.0,85.0,0,1,0,0,0,4,,,,0,0,1,245.0,0,1,1
+SYN-PT-000000038,NON_GLP1_INITIATOR,0,2019-07-27,Metformin,59,Female,Unknown,Not Hispanic or Latino,South,Medicare,0.315,33.1,8.2,125.0,68.0,123.0,84.0,1,1,1,0,0,1,8.0,-0.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000040,GLP1_INITIATOR,1,2019-12-01,GLP-1 receptor agonist,56,Male,Asian,Not Hispanic or Latino,South,Medicaid,0.54,33.6,8.3,86.0,91.0,116.0,67.0,0,1,0,0,0,1,5.7,-2.6,1.0,0,0,1,190.0,0,0,0
+SYN-PT-000000041,NON_GLP1_INITIATOR,0,2019-06-17,Metformin,32,Female,White,Not Hispanic or Latino,South,Commercial,0.453,42.7,6.7,107.0,99.0,156.0,78.0,1,1,0,0,1,1,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000043,NON_GLP1_INITIATOR,0,2020-01-03,Metformin,72,Male,White,Hispanic or Latino,South,Medicaid,0.575,33.9,6.1,136.0,106.0,127.0,80.0,0,1,0,0,0,1,7.0,0.9,0.0,1,0,1,93.0,0,0,0
+SYN-PT-000000044,NON_GLP1_INITIATOR,0,2019-04-07,SGLT2 inhibitor,38,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.543,31.0,9.1,126.0,81.0,110.0,73.0,0,1,0,0,0,1,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000053,NON_GLP1_INITIATOR,0,2019-11-27,Metformin,42,Female,Other / Multiracial,Unknown,Midwest,Commercial,0.526,27.8,9.5,145.0,94.0,119.0,73.0,0,0,0,0,0,1,7.8,-1.7,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000055,GLP1_INITIATOR,1,2020-03-12,GLP-1 receptor agonist,71,Male,Asian,Not Hispanic or Latino,South,Commercial,0.71,37.1,8.2,45.0,86.0,147.0,88.0,1,1,0,0,0,2,5.6,-2.6,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000057,NON_GLP1_INITIATOR,0,2019-08-18,Metformin,55,Male,White,Not Hispanic or Latino,Northeast,Medicare,0.492,39.8,7.5,83.0,98.0,129.0,84.0,1,1,0,0,0,1,7.4,-0.1,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000059,NON_GLP1_INITIATOR,0,2019-05-29,Metformin,47,Male,White,Not Hispanic or Latino,Northeast,Medicare,0.41,28.0,7.7,125.0,51.0,131.0,84.0,0,0,0,0,0,1,,,,0,0,1,220.0,0,0,1
+SYN-PT-000000065,NON_GLP1_INITIATOR,0,2019-02-23,Metformin,64,Male,Black,Not Hispanic or Latino,Midwest,Self-pay / Uninsured,0.546,37.6,9.3,109.0,101.0,160.0,77.0,1,1,0,0,0,3,8.1,-1.2,0.0,0,0,1,24.0,0,0,0
+SYN-PT-000000069,NON_GLP1_INITIATOR,0,2020-03-28,Insulin,69,Male,Black,Not Hispanic or Latino,Northeast,Commercial,0.541,27.2,9.3,66.0,71.0,121.0,70.0,0,0,0,0,0,5,8.5,-0.8,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000073,NON_GLP1_INITIATOR,0,2020-04-29,Sulfonylurea,34,Female,White,Not Hispanic or Latino,West,Commercial,0.578,25.1,5.9,163.0,100.0,139.0,83.0,0,0,0,0,0,4,6.1,0.2,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000076,NON_GLP1_INITIATOR,0,2019-11-12,Metformin,72,Male,White,Not Hispanic or Latino,South,Commercial,0.232,27.0,8.4,46.0,66.0,120.0,86.0,0,0,0,0,0,4,7.4,-1.0,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000082,GLP1_INITIATOR,1,2020-02-15,GLP-1 receptor agonist,63,Male,Asian,Unknown,South,Commercial,0.35,35.0,9.4,106.0,79.0,128.0,84.0,1,1,0,0,0,3,8.3,-1.1,0.0,0,0,1,94.0,0,0,0
+SYN-PT-000000087,NON_GLP1_INITIATOR,0,2020-01-15,Sulfonylurea,57,Female,White,Not Hispanic or Latino,South,Commercial,0.687,29.6,7.0,88.0,66.0,134.0,83.0,1,0,0,0,0,4,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000089,NON_GLP1_INITIATOR,0,2019-06-21,Sulfonylurea,59,Male,Asian,Hispanic or Latino,South,Self-pay / Uninsured,0.491,25.7,8.2,117.0,62.0,120.0,71.0,0,0,0,0,0,4,8.8,0.6,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000092,GLP1_INITIATOR,1,2019-06-02,GLP-1 receptor agonist,76,Male,Unknown,Not Hispanic or Latino,Midwest,Commercial,0.508,,8.0,118.0,97.0,125.0,62.0,0,1,0,0,1,2,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000093,NON_GLP1_INITIATOR,0,2019-07-10,Metformin,57,Female,Other / Multiracial,Not Hispanic or Latino,South,Medicaid,0.369,21.0,8.6,113.0,105.0,123.0,72.0,0,0,0,0,0,1,8.8,0.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000099,GLP1_INITIATOR,1,2019-12-05,GLP-1 receptor agonist,74,Male,White,Not Hispanic or Latino,West,Commercial,0.603,34.4,7.7,122.0,59.0,128.0,84.0,0,1,0,0,1,1,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000105,GLP1_INITIATOR,1,2019-10-06,GLP-1 receptor agonist,66,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.455,30.1,9.6,105.0,92.0,149.0,79.0,0,1,0,0,0,2,6.8,-2.8,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000107,GLP1_INITIATOR,1,2020-04-02,GLP-1 receptor agonist,40,Female,White,Not Hispanic or Latino,South,Medicaid,0.419,32.6,6.7,115.0,87.0,132.0,68.0,0,1,0,0,0,4,7.8,1.1,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000109,NON_GLP1_INITIATOR,0,2019-11-06,Metformin,74,Male,Other / Multiracial,Not Hispanic or Latino,West,Self-pay / Uninsured,0.734,20.3,8.1,118.0,70.0,134.0,73.0,0,0,0,0,0,4,,,,0,0,1,288.0,0,1,1
+SYN-PT-000000111,NON_GLP1_INITIATOR,0,2019-11-13,DPP-4 inhibitor,42,Female,Unknown,Not Hispanic or Latino,Northeast,Medicare,0.688,28.4,8.1,102.0,50.0,114.0,83.0,0,0,0,0,0,2,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000120,NON_GLP1_INITIATOR,0,2019-11-09,Sulfonylurea,55,Male,Black,Hispanic or Latino,Northeast,Commercial,0.687,34.7,7.0,181.0,98.0,118.0,102.0,0,1,0,0,1,4,6.5,-0.5,1.0,1,0,0,365.0,1,0,0
+SYN-PT-000000125,NON_GLP1_INITIATOR,0,2020-01-22,Metformin,75,Female,White,Not Hispanic or Latino,West,Medicare,0.546,31.3,8.9,128.0,89.0,115.0,78.0,0,1,0,1,0,2,7.3,-1.6,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000126,GLP1_INITIATOR,1,2019-10-09,GLP-1 receptor agonist,68,Female,White,Not Hispanic or Latino,West,Medicare,0.633,29.7,7.9,111.0,71.0,119.0,81.0,1,0,0,0,0,2,8.1,0.2,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000128,NON_GLP1_INITIATOR,0,2019-06-29,Sulfonylurea,50,Male,White,Not Hispanic or Latino,Midwest,Medicaid,0.137,18.0,7.6,160.0,112.0,122.0,86.0,0,0,0,0,0,2,7.0,-0.6,0.0,0,0,1,365.0,0,0,0
+SYN-PT-000000130,NON_GLP1_INITIATOR,0,2019-06-03,Metformin,83,Female,White,Hispanic or Latino,West,Commercial,0.775,29.1,7.6,125.0,57.0,153.0,61.0,1,0,0,1,0,8,5.9,-1.7,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000131,NON_GLP1_INITIATOR,0,2020-01-29,SGLT2 inhibitor,57,Female,White,Unknown,South,Commercial,0.404,27.8,7.3,88.0,88.0,128.0,86.0,0,0,0,0,0,2,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000134,NON_GLP1_INITIATOR,0,2019-05-06,Metformin,49,Female,Asian,Not Hispanic or Latino,South,Commercial,0.433,21.9,6.8,64.0,84.0,120.0,79.0,0,0,0,0,0,4,6.3,-0.5,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000136,GLP1_INITIATOR,1,2020-04-01,GLP-1 receptor agonist,60,Female,White,Not Hispanic or Latino,South,Commercial,0.479,32.5,11.3,79.0,87.0,150.0,74.0,0,1,0,0,0,3,8.1,-3.2,0.0,1,0,1,108.0,0,0,0
+SYN-PT-000000137,NON_GLP1_INITIATOR,0,2020-04-03,Metformin,54,Male,White,Not Hispanic or Latino,Midwest,Medicaid,0.522,23.6,7.8,105.0,80.0,108.0,91.0,0,0,1,0,0,1,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000140,GLP1_INITIATOR,1,2019-12-05,GLP-1 receptor agonist,56,Male,Black,Hispanic or Latino,Northeast,Commercial,0.4,25.8,6.8,126.0,60.0,136.0,80.0,1,0,0,0,0,3,5.7,-1.1,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000143,NON_GLP1_INITIATOR,0,2019-06-29,Metformin,38,Female,White,Not Hispanic or Latino,Northeast,Medicare,0.416,30.4,6.6,102.0,130.0,149.0,92.0,1,1,0,0,0,2,6.3,-0.3,1.0,0,1,1,237.0,0,0,0
+SYN-PT-000000144,NON_GLP1_INITIATOR,0,2020-02-21,Insulin,60,Female,White,Not Hispanic or Latino,South,Commercial,0.441,30.9,9.7,119.0,85.0,116.0,89.0,0,1,0,0,0,1,8.9,-0.8,0.0,0,0,1,17.0,0,0,0
+SYN-PT-000000145,GLP1_INITIATOR,1,2019-05-17,GLP-1 receptor agonist,55,Male,White,Not Hispanic or Latino,South,Commercial,0.401,36.9,6.6,81.0,115.0,118.0,85.0,1,1,0,0,0,2,6.2,-0.4,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000146,GLP1_INITIATOR,1,2020-02-02,GLP-1 receptor agonist,60,Female,White,Not Hispanic or Latino,West,Medicare,0.454,35.5,6.6,76.0,111.0,128.0,80.0,0,1,0,0,0,2,7.0,0.4,0.0,0,0,1,111.0,0,0,0
+SYN-PT-000000151,GLP1_INITIATOR,1,2020-04-29,GLP-1 receptor agonist,36,Male,Black,Not Hispanic or Latino,South,Commercial,0.479,33.9,8.6,158.0,98.0,127.0,70.0,0,1,0,0,0,1,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000154,NON_GLP1_INITIATOR,0,2019-08-19,SGLT2 inhibitor,75,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.589,33.8,8.9,184.0,76.0,123.0,71.0,1,1,0,0,0,4,6.6,-2.3,1.0,0,0,1,348.0,0,0,0
+SYN-PT-000000157,NON_GLP1_INITIATOR,0,2019-12-22,Metformin,47,Female,Black,Not Hispanic or Latino,Northeast,Commercial,0.255,28.2,6.6,159.0,69.0,110.0,68.0,0,0,0,0,0,3,5.4,-1.2,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000160,GLP1_INITIATOR,1,2019-04-08,GLP-1 receptor agonist,66,Female,Black,Not Hispanic or Latino,South,Commercial,0.433,29.9,7.8,94.0,59.0,138.0,74.0,0,0,0,0,0,4,6.6,-1.2,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000161,NON_GLP1_INITIATOR,0,2019-11-17,SGLT2 inhibitor,61,Female,Black,Not Hispanic or Latino,Northeast,Commercial,0.427,28.3,6.7,78.0,83.0,90.0,79.0,0,0,0,1,0,2,8.3,1.6,0.0,1,0,1,34.0,0,0,0
+SYN-PT-000000166,NON_GLP1_INITIATOR,0,2019-10-20,Metformin,61,Female,White,Not Hispanic or Latino,West,Medicaid,0.679,25.7,5.8,116.0,52.0,102.0,76.0,0,0,0,0,0,1,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000171,NON_GLP1_INITIATOR,0,2019-08-26,Metformin,50,Female,White,Not Hispanic or Latino,Midwest,Commercial,0.737,33.2,8.1,115.0,97.0,129.0,85.0,0,1,0,0,1,3,8.6,0.5,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000172,GLP1_INITIATOR,1,2019-07-20,GLP-1 receptor agonist,64,Female,White,Not Hispanic or Latino,West,Medicaid,0.836,37.8,8.4,40.0,59.0,119.0,79.0,1,1,0,0,0,1,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000180,NON_GLP1_INITIATOR,0,2019-10-12,DPP-4 inhibitor,46,Male,Black,Not Hispanic or Latino,West,Medicaid,0.351,20.0,7.4,187.0,105.0,114.0,72.0,0,0,0,0,0,1,,,,0,0,1,66.0,0,0,1
+SYN-PT-000000181,GLP1_INITIATOR,1,2019-11-17,GLP-1 receptor agonist,65,Female,White,Not Hispanic or Latino,Northeast,Commercial,0.507,24.0,7.5,104.0,89.0,106.0,76.0,0,0,0,0,0,4,6.5,-1.0,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000187,NON_GLP1_INITIATOR,0,2019-08-25,Metformin,62,Female,White,Not Hispanic or Latino,Midwest,Medicare,0.577,28.7,6.9,92.0,98.0,128.0,80.0,0,0,0,0,0,3,7.8,0.9,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000190,GLP1_INITIATOR,1,2019-11-08,GLP-1 receptor agonist,53,Female,White,Hispanic or Latino,Northeast,Commercial,0.653,29.8,6.8,131.0,96.0,136.0,70.0,0,0,0,1,0,3,,,,0,0,1,14.0,0,0,1
+SYN-PT-000000193,GLP1_INITIATOR,1,2020-04-16,GLP-1 receptor agonist,63,Male,White,Not Hispanic or Latino,South,Medicare,0.493,39.1,7.2,140.0,87.0,122.0,87.0,1,1,0,0,0,5,5.3,-1.9,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000194,GLP1_INITIATOR,1,2019-08-02,GLP-1 receptor agonist,59,Female,White,Not Hispanic or Latino,Northeast,Medicare,0.655,21.0,7.6,160.0,94.0,154.0,71.0,0,0,0,0,0,2,,,,0,0,1,197.0,0,1,1
+SYN-PT-000000195,GLP1_INITIATOR,1,2019-07-19,GLP-1 receptor agonist,64,Female,Other / Multiracial,Not Hispanic or Latino,Northeast,Commercial,0.165,36.7,5.8,86.0,73.0,144.0,70.0,1,1,0,0,0,2,,,,0,0,1,239.0,0,0,1
+SYN-PT-000000197,GLP1_INITIATOR,1,2019-10-09,GLP-1 receptor agonist,61,Female,White,Not Hispanic or Latino,South,Commercial,0.654,31.1,9.0,98.0,94.0,108.0,70.0,0,1,0,0,0,4,8.5,-0.5,0.0,0,1,1,278.0,0,0,0
+SYN-PT-000000198,NON_GLP1_INITIATOR,0,2019-12-30,Metformin,78,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.554,25.8,5.8,94.0,93.0,162.0,85.0,1,0,0,0,1,3,6.3,0.5,1.0,0,0,1,155.0,0,0,0
+SYN-PT-000000202,NON_GLP1_INITIATOR,0,2020-02-14,DPP-4 inhibitor,64,Female,White,Hispanic or Latino,West,Commercial,0.719,23.0,6.3,110.0,82.0,133.0,75.0,0,0,0,0,1,3,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000205,NON_GLP1_INITIATOR,0,2019-05-07,DPP-4 inhibitor,48,Male,White,Not Hispanic or Latino,West,Medicare,0.601,20.6,9.1,114.0,92.0,140.0,74.0,0,0,0,0,0,1,7.7,-1.4,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000207,NON_GLP1_INITIATOR,0,2020-02-12,Metformin,51,Male,Other / Multiracial,Not Hispanic or Latino,South,Commercial,0.237,26.1,8.3,113.0,75.0,117.0,73.0,0,0,0,0,0,1,,,,1,0,0,365.0,1,0,1
+SYN-PT-000000209,NON_GLP1_INITIATOR,0,2020-06-04,Metformin,56,Female,White,Not Hispanic or Latino,Northeast,Medicare,0.39,24.2,5.8,77.0,92.0,113.0,61.0,0,0,0,0,0,1,,,,0,0,1,365.0,0,0,1
+SYN-PT-000000211,GLP1_INITIATOR,1,2019-09-08,GLP-1 receptor agonist,33,Male,Other / Multiracial,Not Hispanic or Latino,Midwest,Commercial,0.778,34.9,7.6,119.0,109.0,125.0,92.0,0,1,0,0,0,3,8.8,1.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000216,NON_GLP1_INITIATOR,0,2019-12-04,SGLT2 inhibitor,51,Female,White,Not Hispanic or Latino,Northeast,Self-pay / Uninsured,0.438,32.0,7.3,110.0,86.0,118.0,89.0,0,1,0,0,0,5,,,,0,0,1,14.0,0,0,1
+SYN-PT-000000217,NON_GLP1_INITIATOR,0,2019-05-27,Metformin,80,Male,Black,Unknown,Midwest,Commercial,0.484,27.0,7.1,87.0,76.0,143.0,68.0,1,0,0,1,0,7,8.8,1.7,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000219,NON_GLP1_INITIATOR,0,2019-08-20,SGLT2 inhibitor,72,Male,White,Not Hispanic or Latino,Midwest,Medicare,0.337,29.5,7.9,40.0,78.0,118.0,81.0,0,0,0,0,0,2,7.9,0.0,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000224,NON_GLP1_INITIATOR,0,2020-03-29,SGLT2 inhibitor,47,Female,White,Not Hispanic or Latino,South,Medicare,0.557,34.2,7.2,91.0,99.0,152.0,77.0,1,1,0,0,0,1,9.3,2.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000225,NON_GLP1_INITIATOR,0,2019-11-11,Metformin,80,Male,White,Not Hispanic or Latino,Northeast,Medicare,0.784,40.3,6.7,127.0,94.0,133.0,71.0,1,1,0,0,0,1,7.2,0.5,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000228,GLP1_INITIATOR,1,2019-10-22,GLP-1 receptor agonist,46,Female,Black,Not Hispanic or Latino,South,Commercial,0.589,39.4,8.1,42.0,77.0,137.0,76.0,0,1,0,0,0,1,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000230,GLP1_INITIATOR,1,2019-06-11,GLP-1 receptor agonist,34,Male,Unknown,Not Hispanic or Latino,South,Commercial,0.504,37.6,7.1,182.0,103.0,121.0,63.0,0,1,0,0,0,2,8.0,0.9,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000231,NON_GLP1_INITIATOR,0,2019-03-19,Sulfonylurea,41,Female,White,Hispanic or Latino,Midwest,Commercial,0.344,28.6,6.3,116.0,86.0,106.0,81.0,0,0,0,0,0,1,,,,0,0,1,74.0,0,0,1
+SYN-PT-000000233,NON_GLP1_INITIATOR,0,2019-06-19,Metformin,44,Male,White,Not Hispanic or Latino,West,Medicare,0.397,30.4,8.5,94.0,88.0,151.0,85.0,0,1,0,0,0,1,8.9,0.4,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000239,GLP1_INITIATOR,1,2019-04-08,GLP-1 receptor agonist,70,Female,Other / Multiracial,Not Hispanic or Latino,Northeast,Commercial,0.574,35.3,5.8,78.0,55.0,137.0,85.0,0,1,0,0,0,4,7.6,1.8,0.0,0,0,1,180.0,0,0,0
+SYN-PT-000000241,GLP1_INITIATOR,1,2019-07-20,GLP-1 receptor agonist,54,Female,Black,Hispanic or Latino,South,Commercial,0.533,36.4,8.6,69.0,85.0,120.0,82.0,0,1,1,0,0,2,8.0,-0.6,0.0,1,0,1,52.0,0,0,0
+SYN-PT-000000243,NON_GLP1_INITIATOR,0,2019-12-06,DPP-4 inhibitor,64,Male,Black,Not Hispanic or Latino,South,Commercial,0.553,22.1,5.8,64.0,59.0,143.0,72.0,1,0,0,1,0,5,,,,1,0,1,111.0,0,0,1
+SYN-PT-000000244,NON_GLP1_INITIATOR,0,2019-07-27,DPP-4 inhibitor,43,Female,White,Unknown,South,Commercial,0.862,34.7,8.3,108.0,95.0,104.0,75.0,0,1,0,0,0,4,7.8,-0.5,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000245,NON_GLP1_INITIATOR,0,2019-08-02,Metformin,63,Male,Black,Not Hispanic or Latino,Northeast,Medicare,0.271,35.0,6.1,157.0,76.0,131.0,71.0,1,1,0,0,0,1,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000246,NON_GLP1_INITIATOR,0,2019-08-07,Metformin,59,Male,Other / Multiracial,Not Hispanic or Latino,Northeast,Commercial,0.392,39.2,5.8,115.0,109.0,151.0,83.0,1,1,0,0,0,2,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000247,NON_GLP1_INITIATOR,0,2019-04-28,Metformin,42,Female,Black,Not Hispanic or Latino,Midwest,Commercial,0.46,22.0,8.2,79.0,64.0,147.0,85.0,0,0,0,0,0,2,,,,0,0,1,14.0,0,1,1
+SYN-PT-000000252,NON_GLP1_INITIATOR,0,2019-12-02,Metformin,50,Male,White,Not Hispanic or Latino,West,Commercial,0.214,31.9,7.5,103.0,106.0,110.0,65.0,1,1,0,0,0,2,8.7,1.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000255,GLP1_INITIATOR,1,2019-07-29,GLP-1 receptor agonist,45,Female,Black,Not Hispanic or Latino,Northeast,Commercial,0.229,35.1,8.7,124.0,111.0,146.0,77.0,1,1,0,0,0,6,8.9,0.2,0.0,0,0,1,182.0,0,0,0
+SYN-PT-000000259,NON_GLP1_INITIATOR,0,2020-02-18,Insulin,56,Female,White,Unknown,Midwest,Medicare,0.179,32.3,10.1,106.0,87.0,123.0,98.0,0,1,0,0,0,2,10.6,0.5,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000261,NON_GLP1_INITIATOR,0,2020-01-02,Metformin,76,Male,White,Not Hispanic or Latino,Midwest,Medicare,0.417,20.6,8.9,104.0,75.0,122.0,76.0,0,0,0,1,0,3,7.6,-1.3,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000262,GLP1_INITIATOR,1,2019-07-09,GLP-1 receptor agonist,35,Male,Other / Multiracial,Not Hispanic or Latino,West,Medicaid,0.598,30.2,8.6,130.0,107.0,125.0,80.0,0,1,0,0,1,2,7.2,-1.4,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000264,GLP1_INITIATOR,1,2019-09-19,GLP-1 receptor agonist,83,Male,White,Not Hispanic or Latino,South,Commercial,0.249,37.6,7.5,126.0,81.0,124.0,83.0,0,1,0,0,0,2,7.5,0.0,0.0,0,1,1,365.0,0,0,0
+SYN-PT-000000267,GLP1_INITIATOR,1,2020-04-22,GLP-1 receptor agonist,63,Female,White,Not Hispanic or Latino,West,Commercial,0.494,42.3,8.0,105.0,64.0,138.0,87.0,1,1,0,1,0,6,6.1,-1.9,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000273,NON_GLP1_INITIATOR,0,2020-05-17,SGLT2 inhibitor,79,Male,White,Not Hispanic or Latino,South,Medicare,0.767,17.0,6.8,117.0,69.0,120.0,90.0,0,0,0,0,0,2,5.9,-0.9,1.0,1,0,1,258.0,0,0,0
+SYN-PT-000000277,NON_GLP1_INITIATOR,0,2019-05-13,SGLT2 inhibitor,67,Male,White,Not Hispanic or Latino,West,Medicare,0.538,34.4,7.7,126.0,97.0,129.0,79.0,1,1,0,0,0,2,7.2,-0.5,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000279,GLP1_INITIATOR,1,2019-08-08,GLP-1 receptor agonist,75,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.129,38.4,9.8,103.0,97.0,116.0,74.0,0,1,0,0,0,1,,,,0,0,1,29.0,0,0,1
+SYN-PT-000000289,NON_GLP1_INITIATOR,0,2019-12-07,Metformin,55,Male,White,Hispanic or Latino,West,Commercial,0.13,33.1,10.4,74.0,118.0,129.0,75.0,0,1,0,0,0,5,7.4,-3.0,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000298,GLP1_INITIATOR,1,2019-05-08,GLP-1 receptor agonist,60,Female,White,Unknown,West,Commercial,0.382,46.0,5.8,120.0,90.0,129.0,73.0,1,1,0,0,0,4,6.5,0.7,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000299,NON_GLP1_INITIATOR,0,2019-12-09,Metformin,61,Female,Black,Not Hispanic or Latino,Northeast,Commercial,0.456,44.8,9.3,69.0,60.0,127.0,69.0,1,1,0,0,0,4,7.6,-1.7,0.0,0,0,1,365.0,0,0,0
+SYN-PT-000000304,NON_GLP1_INITIATOR,0,2019-06-14,DPP-4 inhibitor,45,Female,White,Not Hispanic or Latino,Midwest,Medicare,0.372,18.3,8.3,125.0,121.0,141.0,80.0,0,0,0,0,0,4,7.7,-0.6,0.0,0,0,1,213.0,0,0,0
+SYN-PT-000000305,NON_GLP1_INITIATOR,0,2019-08-24,SGLT2 inhibitor,55,Male,White,Not Hispanic or Latino,South,Medicare,0.143,33.3,7.1,96.0,94.0,126.0,75.0,1,1,0,0,0,6,8.4,1.3,0.0,0,1,1,75.0,0,0,0
+SYN-PT-000000310,GLP1_INITIATOR,1,2019-09-02,GLP-1 receptor agonist,54,Female,Other / Multiracial,Not Hispanic or Latino,Midwest,Commercial,0.577,33.4,6.5,92.0,113.0,129.0,75.0,0,1,0,0,0,1,7.4,0.9,0.0,0,1,1,101.0,0,0,0
+SYN-PT-000000312,NON_GLP1_INITIATOR,0,2019-04-15,Metformin,61,Female,White,Hispanic or Latino,South,Commercial,0.566,26.2,5.8,136.0,79.0,111.0,71.0,0,0,0,0,0,3,5.8,0.0,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000313,NON_GLP1_INITIATOR,0,2020-05-12,Metformin,44,Female,White,Hispanic or Latino,South,Commercial,0.105,27.2,7.3,76.0,77.0,116.0,75.0,0,0,0,0,0,1,8.2,0.9,0.0,0,0,1,14.0,0,0,0
+SYN-PT-000000315,NON_GLP1_INITIATOR,0,2020-02-06,Metformin,62,Female,White,Not Hispanic or Latino,South,Commercial,0.368,31.5,7.4,40.0,85.0,92.0,59.0,0,1,1,0,0,1,6.3,-1.1,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000316,NON_GLP1_INITIATOR,0,2020-05-18,Metformin,73,Female,Other / Multiracial,Not Hispanic or Latino,South,Medicare,0.39,30.9,8.2,85.0,87.0,123.0,71.0,0,1,0,0,1,5,8.6,0.4,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000317,NON_GLP1_INITIATOR,0,2019-07-22,Metformin,73,Female,White,Not Hispanic or Latino,Midwest,Commercial,0.305,40.2,8.0,51.0,77.0,136.0,78.0,0,1,0,0,0,4,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000318,NON_GLP1_INITIATOR,0,2019-11-01,Metformin,83,Female,White,Not Hispanic or Latino,South,Commercial,0.686,,5.8,145.0,93.0,125.0,71.0,0,1,0,0,0,1,,,,0,0,1,33.0,0,0,1
+SYN-PT-000000321,NON_GLP1_INITIATOR,0,2019-08-08,Metformin,57,Male,White,Not Hispanic or Latino,West,Commercial,0.113,23.6,9.2,118.0,81.0,118.0,63.0,0,0,1,0,0,1,6.6,-2.6,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000322,NON_GLP1_INITIATOR,0,2020-01-09,Sulfonylurea,57,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.201,23.6,7.8,58.0,72.0,118.0,85.0,0,0,0,0,0,5,8.1,0.3,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000330,GLP1_INITIATOR,1,2020-01-27,GLP-1 receptor agonist,72,Male,White,Not Hispanic or Latino,South,Medicaid,0.646,33.5,8.2,172.0,82.0,124.0,80.0,0,1,0,0,0,3,8.2,0.0,0.0,1,1,0,365.0,1,0,0
+SYN-PT-000000331,GLP1_INITIATOR,1,2019-04-23,GLP-1 receptor agonist,65,Female,White,Not Hispanic or Latino,West,Medicare,0.523,36.2,6.8,77.0,92.0,123.0,66.0,0,1,0,0,0,3,7.4,0.6,0.0,0,0,1,320.0,0,0,0
+SYN-PT-000000336,NON_GLP1_INITIATOR,0,2019-03-08,Metformin,63,Male,Black,Not Hispanic or Latino,West,Medicare,0.525,40.7,8.0,122.0,73.0,134.0,72.0,1,1,0,0,0,5,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000337,GLP1_INITIATOR,1,2019-07-07,GLP-1 receptor agonist,37,Female,White,Not Hispanic or Latino,Northeast,Medicare,0.488,47.0,7.5,129.0,104.0,138.0,82.0,1,1,0,0,0,3,6.8,-0.7,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000339,NON_GLP1_INITIATOR,0,2019-11-06,SGLT2 inhibitor,65,Female,Black,Not Hispanic or Latino,West,Medicare,0.415,29.4,6.3,84.0,81.0,147.0,77.0,1,0,1,0,0,2,5.4,-0.9,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000342,NON_GLP1_INITIATOR,0,2019-05-03,SGLT2 inhibitor,44,Male,Black,Not Hispanic or Latino,West,Medicaid,0.123,29.1,6.4,103.0,101.0,138.0,80.0,0,0,0,0,1,2,8.0,1.6,0.0,0,0,1,125.0,0,0,0
+SYN-PT-000000347,GLP1_INITIATOR,1,2019-06-22,GLP-1 receptor agonist,76,Male,White,Hispanic or Latino,South,Commercial,0.423,36.0,8.1,92.0,48.0,139.0,93.0,1,1,0,1,0,6,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000360,NON_GLP1_INITIATOR,0,2020-01-26,Metformin,49,Male,White,Not Hispanic or Latino,Northeast,Medicaid,0.812,34.8,8.2,77.0,90.0,136.0,90.0,1,1,0,0,0,2,6.8,-1.4,1.0,1,0,0,365.0,1,0,0
+SYN-PT-000000368,NON_GLP1_INITIATOR,0,2019-08-25,Metformin,50,Male,White,Not Hispanic or Latino,South,Medicare,0.74,31.1,8.8,106.0,113.0,116.0,86.0,0,1,0,0,1,2,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000370,GLP1_INITIATOR,1,2019-05-31,GLP-1 receptor agonist,46,Male,Black,Not Hispanic or Latino,Midwest,Commercial,0.247,39.7,8.7,101.0,103.0,157.0,86.0,1,1,0,0,0,4,7.5,-1.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000372,NON_GLP1_INITIATOR,0,2019-03-06,Metformin,61,Male,White,Not Hispanic or Latino,South,Medicare,0.679,42.8,8.6,104.0,87.0,118.0,67.0,1,1,0,0,0,4,8.0,-0.6,0.0,0,0,1,38.0,0,0,0
+SYN-PT-000000374,NON_GLP1_INITIATOR,0,2020-01-31,Sulfonylurea,71,Female,White,Not Hispanic or Latino,Northeast,Commercial,0.495,41.6,7.5,153.0,54.0,127.0,83.0,1,1,1,0,0,3,7.4,-0.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000379,GLP1_INITIATOR,1,2020-02-24,GLP-1 receptor agonist,31,Male,White,Unknown,South,Medicare,0.157,27.9,5.8,98.0,111.0,155.0,88.0,0,0,0,0,1,2,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000385,GLP1_INITIATOR,1,2019-05-19,GLP-1 receptor agonist,49,Male,White,Not Hispanic or Latino,West,Commercial,0.444,29.4,5.8,116.0,90.0,128.0,76.0,1,0,0,0,0,3,5.6,-0.2,1.0,0,0,1,33.0,0,0,0
+SYN-PT-000000389,NON_GLP1_INITIATOR,0,2020-02-29,Metformin,65,Female,Black,Hispanic or Latino,South,Commercial,0.339,33.6,6.7,40.0,88.0,111.0,58.0,0,1,0,0,0,1,,,,1,0,0,365.0,1,0,1
+SYN-PT-000000390,NON_GLP1_INITIATOR,0,2019-09-30,Metformin,55,Male,Unknown,Not Hispanic or Latino,West,Medicaid,0.529,43.9,9.6,152.0,125.0,118.0,86.0,0,1,0,0,1,4,9.3,-0.3,0.0,1,0,1,61.0,0,0,0
+SYN-PT-000000393,NON_GLP1_INITIATOR,0,2020-01-02,Sulfonylurea,62,Female,White,Not Hispanic or Latino,Northeast,Medicaid,0.233,36.7,7.8,130.0,89.0,124.0,85.0,0,1,0,0,0,2,7.5,-0.3,0.0,0,0,1,58.0,0,0,0
+SYN-PT-000000397,NON_GLP1_INITIATOR,0,2019-10-01,Insulin,44,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.755,40.2,10.0,72.0,104.0,122.0,79.0,0,1,0,0,0,3,8.9,-1.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000400,NON_GLP1_INITIATOR,0,2019-04-17,Metformin,68,Female,White,Not Hispanic or Latino,South,Medicaid,0.827,31.6,6.8,117.0,45.0,128.0,66.0,0,1,0,0,1,1,7.0,0.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000401,NON_GLP1_INITIATOR,0,2019-12-19,Metformin,51,Male,Asian,Not Hispanic or Latino,South,Medicare,0.452,19.0,7.2,83.0,95.0,151.0,90.0,1,0,0,0,0,2,7.8,0.6,0.0,0,0,1,14.0,0,0,0
+SYN-PT-000000402,NON_GLP1_INITIATOR,0,2019-11-15,Metformin,60,Female,Black,Unknown,South,Commercial,0.103,31.3,5.8,123.0,75.0,131.0,68.0,1,1,0,0,0,3,,,,0,0,1,38.0,0,0,1
+SYN-PT-000000408,GLP1_INITIATOR,1,2019-04-21,GLP-1 receptor agonist,41,Male,Asian,Not Hispanic or Latino,South,Medicare,0.255,32.8,8.0,120.0,119.0,138.0,64.0,0,1,0,0,1,2,,,,0,0,1,116.0,0,0,1
+SYN-PT-000000412,NON_GLP1_INITIATOR,0,2020-01-27,DPP-4 inhibitor,65,Male,Black,Not Hispanic or Latino,West,Commercial,0.691,26.1,6.7,131.0,114.0,122.0,80.0,0,0,0,0,0,5,6.3,-0.4,1.0,0,1,1,224.0,0,0,0
+SYN-PT-000000413,NON_GLP1_INITIATOR,0,2020-01-27,DPP-4 inhibitor,54,Female,White,Not Hispanic or Latino,Midwest,Medicare,0.233,41.3,6.8,80.0,49.0,150.0,77.0,0,1,0,0,0,3,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000416,NON_GLP1_INITIATOR,0,2019-08-03,Metformin,57,Female,White,Not Hispanic or Latino,Midwest,Medicare,0.745,29.9,7.5,115.0,72.0,121.0,81.0,0,0,0,0,0,1,6.8,-0.7,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000420,GLP1_INITIATOR,1,2019-05-30,GLP-1 receptor agonist,60,Male,White,Not Hispanic or Latino,South,Commercial,0.757,38.7,8.0,117.0,97.0,147.0,82.0,1,1,0,0,0,3,7.1,-0.9,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000427,NON_GLP1_INITIATOR,0,2020-04-15,Metformin,73,Female,White,Hispanic or Latino,Northeast,Commercial,0.694,38.6,7.8,108.0,87.0,137.0,94.0,1,1,0,0,0,5,6.9,-0.9,1.0,1,1,0,365.0,1,0,0
+SYN-PT-000000429,NON_GLP1_INITIATOR,0,2020-02-14,Sulfonylurea,29,Male,Black,Unknown,South,Medicaid,0.356,25.1,5.8,80.0,66.0,143.0,88.0,0,0,0,0,1,3,5.9,0.1,1.0,1,0,0,365.0,1,0,0
+SYN-PT-000000432,NON_GLP1_INITIATOR,0,2019-06-15,SGLT2 inhibitor,69,Male,Black,Not Hispanic or Latino,Northeast,Self-pay / Uninsured,0.777,29.0,5.8,121.0,12.0,113.0,81.0,0,0,1,0,0,4,,,,0,1,0,365.0,1,1,1
+SYN-PT-000000435,NON_GLP1_INITIATOR,0,2019-05-03,DPP-4 inhibitor,68,Male,White,Unknown,South,Medicare,0.21,27.2,9.0,73.0,56.0,131.0,90.0,1,0,1,0,0,3,7.8,-1.2,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000439,NON_GLP1_INITIATOR,0,2020-02-22,DPP-4 inhibitor,57,Female,White,Not Hispanic or Latino,Midwest,Commercial,0.68,33.0,8.1,113.0,75.0,143.0,76.0,0,1,0,0,0,2,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000441,NON_GLP1_INITIATOR,0,2019-05-09,Metformin,56,Male,White,Not Hispanic or Latino,South,Commercial,0.184,29.1,9.0,121.0,92.0,145.0,65.0,0,0,0,0,0,3,6.9,-2.1,1.0,0,0,1,77.0,0,0,0
+SYN-PT-000000444,NON_GLP1_INITIATOR,0,2019-05-25,Metformin,70,Female,Other / Multiracial,Not Hispanic or Latino,South,Commercial,0.518,25.8,5.8,132.0,75.0,161.0,82.0,0,0,0,0,0,4,6.3,0.5,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000446,NON_GLP1_INITIATOR,0,2020-02-05,Metformin,69,Male,Other / Multiracial,Not Hispanic or Latino,West,Medicare,0.556,25.8,8.2,133.0,72.0,121.0,90.0,0,0,0,0,0,4,8.1,-0.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000449,NON_GLP1_INITIATOR,0,2019-07-09,DPP-4 inhibitor,66,Female,Unknown,Hispanic or Latino,Midwest,Medicare,0.202,28.3,5.8,90.0,86.0,111.0,80.0,1,0,0,0,0,1,,,,0,0,1,147.0,0,0,1
+SYN-PT-000000451,NON_GLP1_INITIATOR,0,2020-01-10,SGLT2 inhibitor,62,Female,White,Not Hispanic or Latino,West,Commercial,0.936,34.8,6.0,109.0,86.0,125.0,81.0,1,1,0,0,0,1,,,,0,0,1,94.0,0,1,1
+SYN-PT-000000452,GLP1_INITIATOR,1,2020-03-26,GLP-1 receptor agonist,45,Male,White,Not Hispanic or Latino,Northeast,Medicare,0.696,38.4,6.7,132.0,114.0,108.0,82.0,0,1,0,0,0,1,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000454,NON_GLP1_INITIATOR,0,2019-11-18,Metformin,56,Male,White,Not Hispanic or Latino,South,Medicaid,0.596,23.9,6.9,122.0,72.0,124.0,64.0,0,0,0,0,1,5,9.2,2.3,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000458,GLP1_INITIATOR,1,2019-12-13,GLP-1 receptor agonist,58,Female,White,Not Hispanic or Latino,South,Medicare,0.303,27.9,8.6,74.0,90.0,129.0,76.0,0,0,0,0,0,3,6.7,-1.9,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000461,GLP1_INITIATOR,1,2020-05-04,GLP-1 receptor agonist,67,Male,White,Not Hispanic or Latino,Northeast,Commercial,0.509,26.5,6.3,122.0,46.0,139.0,83.0,1,0,1,0,1,3,6.5,0.2,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000469,GLP1_INITIATOR,1,2020-05-06,GLP-1 receptor agonist,56,Female,Other / Multiracial,Not Hispanic or Latino,Midwest,Commercial,0.279,29.5,8.3,125.0,60.0,113.0,82.0,0,0,0,0,0,1,8.7,0.4,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000474,GLP1_INITIATOR,1,2020-02-23,GLP-1 receptor agonist,60,Female,White,Unknown,Midwest,Medicare,0.432,46.6,8.4,106.0,87.0,138.0,82.0,0,1,0,0,0,2,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000477,NON_GLP1_INITIATOR,0,2019-06-01,Sulfonylurea,52,Female,White,Not Hispanic or Latino,West,Medicaid,0.445,25.0,6.0,117.0,97.0,145.0,70.0,0,0,0,0,0,6,5.9,-0.1,1.0,0,0,1,185.0,0,0,0
+SYN-PT-000000480,GLP1_INITIATOR,1,2020-04-09,GLP-1 receptor agonist,34,Female,White,Unknown,Northeast,Medicare,0.367,35.9,10.2,156.0,103.0,142.0,72.0,0,1,0,0,0,2,10.1,-0.1,0.0,0,0,1,365.0,0,0,0
+SYN-PT-000000482,GLP1_INITIATOR,1,2020-01-23,GLP-1 receptor agonist,49,Female,Black,Not Hispanic or Latino,South,Commercial,0.297,32.9,9.0,104.0,90.0,124.0,69.0,0,1,0,0,0,7,7.8,-1.2,0.0,0,0,1,197.0,0,0,0
+SYN-PT-000000488,NON_GLP1_INITIATOR,0,2020-04-04,Metformin,58,Male,White,Not Hispanic or Latino,Midwest,Medicare,0.596,21.8,7.2,126.0,93.0,108.0,98.0,0,0,0,0,0,2,7.6,0.4,0.0,0,1,1,102.0,0,0,0
+SYN-PT-000000491,NON_GLP1_INITIATOR,0,2019-11-06,Metformin,53,Male,Black,Not Hispanic or Latino,West,Commercial,0.341,37.8,8.6,48.0,87.0,132.0,66.0,0,1,0,1,0,5,7.8,-0.8,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000493,GLP1_INITIATOR,1,2020-04-03,GLP-1 receptor agonist,66,Female,White,Not Hispanic or Latino,South,Commercial,0.406,25.4,7.2,116.0,88.0,154.0,64.0,1,0,0,0,0,1,5.8,-1.4,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000494,GLP1_INITIATOR,1,2020-04-09,GLP-1 receptor agonist,35,Female,White,Not Hispanic or Latino,West,Commercial,0.434,25.2,8.1,128.0,89.0,140.0,73.0,0,0,0,0,0,4,8.1,0.0,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000495,GLP1_INITIATOR,1,2020-06-01,GLP-1 receptor agonist,68,Male,Other / Multiracial,Hispanic or Latino,Midwest,Commercial,0.753,32.8,7.6,44.0,96.0,121.0,69.0,0,1,0,0,0,4,7.7,0.1,0.0,0,0,1,27.0,0,0,0
+SYN-PT-000000497,NON_GLP1_INITIATOR,0,2020-01-27,Metformin,58,Male,White,Not Hispanic or Latino,Midwest,Medicare,0.331,26.4,5.8,119.0,77.0,115.0,76.0,0,0,0,0,0,2,7.1,1.3,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000499,GLP1_INITIATOR,1,2020-02-25,GLP-1 receptor agonist,75,Male,Black,Hispanic or Latino,Northeast,Commercial,0.466,42.9,7.9,133.0,84.0,134.0,77.0,1,1,0,0,0,3,9.9,2.0,0.0,0,0,1,14.0,0,0,0
+SYN-PT-000000502,GLP1_INITIATOR,1,2020-02-18,GLP-1 receptor agonist,54,Male,White,Hispanic or Latino,South,Commercial,0.758,40.9,7.5,102.0,67.0,116.0,66.0,1,1,0,0,0,5,7.0,-0.5,0.0,0,0,1,41.0,0,0,0
+SYN-PT-000000504,NON_GLP1_INITIATOR,0,2020-07-04,Metformin,87,Female,Black,Not Hispanic or Latino,Midwest,Medicaid,0.328,26.6,6.9,116.0,93.0,113.0,72.0,0,0,0,0,0,2,,,,0,0,1,38.0,0,1,1
+SYN-PT-000000505,GLP1_INITIATOR,1,2019-05-09,GLP-1 receptor agonist,42,Female,White,Not Hispanic or Latino,West,Medicaid,0.47,30.0,8.5,78.0,88.0,129.0,78.0,0,1,0,0,0,2,6.7,-1.8,1.0,0,0,1,31.0,0,0,0
+SYN-PT-000000506,GLP1_INITIATOR,1,2019-11-05,GLP-1 receptor agonist,71,Female,Black,Unknown,South,Medicare,0.679,34.2,7.9,138.0,57.0,144.0,80.0,0,1,0,0,0,4,,,,0,0,0,365.0,1,0,1
+SYN-PT-000000510,GLP1_INITIATOR,1,2020-02-04,GLP-1 receptor agonist,58,Female,White,Not Hispanic or Latino,South,Medicare,0.222,37.8,8.9,81.0,66.0,138.0,91.0,0,1,0,0,1,2,,,,0,0,1,130.0,0,1,1
+SYN-PT-000000513,NON_GLP1_INITIATOR,0,2019-03-24,Metformin,67,Female,White,Not Hispanic or Latino,South,Medicare,0.309,22.6,6.8,105.0,69.0,118.0,77.0,0,0,0,0,0,2,8.9,2.1,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000514,NON_GLP1_INITIATOR,0,2019-08-09,DPP-4 inhibitor,75,Male,Unknown,Not Hispanic or Latino,Midwest,Commercial,0.716,27.9,7.8,55.0,106.0,159.0,74.0,0,0,0,0,0,1,7.4,-0.4,0.0,1,0,1,36.0,0,0,0
+SYN-PT-000000516,NON_GLP1_INITIATOR,0,2020-02-19,DPP-4 inhibitor,53,Male,White,Not Hispanic or Latino,West,Medicare,0.848,27.1,7.5,105.0,110.0,174.0,88.0,1,0,0,0,1,3,8.4,0.9,0.0,0,0,1,14.0,0,0,0
+SYN-PT-000000525,GLP1_INITIATOR,1,2020-01-24,GLP-1 receptor agonist,45,Female,White,Not Hispanic or Latino,West,Commercial,0.378,32.8,8.8,74.0,113.0,147.0,55.0,0,1,0,0,0,1,7.4,-1.4,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000527,NON_GLP1_INITIATOR,0,2019-06-03,SGLT2 inhibitor,52,Male,Black,Not Hispanic or Latino,Northeast,Commercial,0.55,27.3,7.4,80.0,85.0,137.0,96.0,0,0,0,0,0,1,7.1,-0.3,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000528,GLP1_INITIATOR,1,2019-06-30,GLP-1 receptor agonist,61,Male,Unknown,Not Hispanic or Latino,Midwest,Commercial,0.465,34.5,8.2,169.0,96.0,150.0,92.0,1,1,0,0,0,1,6.5,-1.7,1.0,0,0,1,164.0,0,0,0
+SYN-PT-000000529,NON_GLP1_INITIATOR,0,2019-10-29,DPP-4 inhibitor,56,Female,Asian,Hispanic or Latino,Midwest,Medicare,0.768,35.6,9.5,92.0,120.0,143.0,82.0,1,1,0,0,0,1,9.0,-0.5,0.0,0,0,1,365.0,0,0,0
+SYN-PT-000000530,NON_GLP1_INITIATOR,0,2019-10-28,Metformin,62,Female,White,Not Hispanic or Latino,West,Commercial,0.199,28.0,6.3,69.0,83.0,131.0,80.0,0,0,0,1,0,1,,,,1,0,0,365.0,1,0,1
+SYN-PT-000000532,GLP1_INITIATOR,1,2020-03-05,GLP-1 receptor agonist,67,Female,White,Not Hispanic or Latino,Northeast,Commercial,0.405,29.1,9.0,132.0,99.0,130.0,68.0,1,0,0,0,0,3,7.9,-1.1,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000535,GLP1_INITIATOR,1,2019-09-30,GLP-1 receptor agonist,65,Female,Unknown,Not Hispanic or Latino,Midwest,Commercial,0.701,36.6,7.3,157.0,83.0,114.0,77.0,0,1,0,0,0,2,7.9,0.6,0.0,0,1,0,365.0,1,0,0
+SYN-PT-000000540,NON_GLP1_INITIATOR,0,2019-04-30,Metformin,54,Male,White,Not Hispanic or Latino,Midwest,Medicaid,0.75,31.8,7.3,43.0,79.0,126.0,77.0,0,1,1,0,0,1,,,,1,0,0,365.0,1,0,1
+SYN-PT-000000542,GLP1_INITIATOR,1,2019-10-02,GLP-1 receptor agonist,58,Female,Black,Not Hispanic or Latino,Midwest,Commercial,0.71,48.1,8.4,130.0,60.0,137.0,84.0,1,1,1,0,0,7,8.4,0.0,0.0,0,0,1,339.0,0,0,0
+SYN-PT-000000545,NON_GLP1_INITIATOR,0,2020-01-07,Insulin,74,Male,White,Unknown,West,Commercial,0.362,28.4,9.7,95.0,79.0,145.0,88.0,0,0,0,1,0,3,8.9,-0.8,0.0,0,1,0,365.0,1,0,0
+SYN-PT-000000548,GLP1_INITIATOR,1,2019-02-18,GLP-1 receptor agonist,59,Female,Asian,Not Hispanic or Latino,West,Commercial,0.279,33.3,8.8,103.0,67.0,129.0,82.0,0,1,0,0,0,6,6.9,-1.9,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000550,GLP1_INITIATOR,1,2019-07-08,GLP-1 receptor agonist,65,Male,White,Unknown,Midwest,Medicare,0.483,38.4,9.8,139.0,86.0,112.0,79.0,1,1,0,0,0,3,7.9,-1.9,0.0,0,0,1,318.0,0,0,0
+SYN-PT-000000555,NON_GLP1_INITIATOR,0,2020-01-04,Sulfonylurea,40,Female,White,Not Hispanic or Latino,South,Medicare,0.466,27.7,8.1,115.0,99.0,123.0,82.0,0,0,0,0,0,2,6.5,-1.6,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000558,NON_GLP1_INITIATOR,0,2019-12-23,Metformin,60,Female,Black,Not Hispanic or Latino,Northeast,Medicare,0.31,27.3,5.8,72.0,121.0,146.0,79.0,0,0,0,0,0,4,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000559,NON_GLP1_INITIATOR,0,2019-10-15,Metformin,62,Male,Asian,Not Hispanic or Latino,South,Commercial,0.397,43.8,6.9,119.0,86.0,141.0,93.0,0,1,0,0,0,1,7.4,0.5,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000562,NON_GLP1_INITIATOR,0,2019-07-29,SGLT2 inhibitor,55,Male,Black,Not Hispanic or Latino,South,Medicaid,0.437,39.7,7.8,150.0,69.0,145.0,74.0,1,1,0,0,0,5,,,,0,0,1,168.0,0,0,1
+SYN-PT-000000573,NON_GLP1_INITIATOR,0,2019-03-06,Metformin,57,Male,Black,Not Hispanic or Latino,South,Commercial,0.583,31.9,8.0,100.0,102.0,149.0,82.0,1,1,0,0,0,4,,,,1,0,0,365.0,1,0,1
+SYN-PT-000000575,GLP1_INITIATOR,1,2019-12-07,GLP-1 receptor agonist,64,Female,White,Not Hispanic or Latino,South,Medicare,0.188,37.3,8.5,93.0,85.0,156.0,77.0,1,1,0,0,0,3,6.9,-1.6,1.0,0,0,1,116.0,0,0,0
+SYN-PT-000000579,GLP1_INITIATOR,1,2020-03-13,GLP-1 receptor agonist,55,Female,White,Not Hispanic or Latino,Midwest,Commercial,0.583,33.4,9.7,66.0,98.0,125.0,91.0,1,1,0,0,0,4,9.3,-0.4,0.0,0,1,1,222.0,0,0,0
+SYN-PT-000000581,NON_GLP1_INITIATOR,0,2020-02-04,Metformin,58,Male,Black,Unknown,South,Medicare,0.279,26.0,5.8,108.0,68.0,106.0,76.0,0,0,0,0,1,4,7.4,1.6,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000587,NON_GLP1_INITIATOR,0,2019-07-17,Metformin,48,Female,White,Not Hispanic or Latino,South,Medicare,0.489,37.5,9.3,122.0,96.0,125.0,85.0,1,1,0,0,1,4,9.9,0.6,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000592,NON_GLP1_INITIATOR,0,2019-11-16,Metformin,49,Male,White,Not Hispanic or Latino,South,Commercial,0.613,36.7,6.9,120.0,64.0,156.0,70.0,1,1,0,0,0,3,,,,0,0,0,365.0,1,1,1
+SYN-PT-000000593,NON_GLP1_INITIATOR,0,2020-02-28,Metformin,43,Female,Black,Not Hispanic or Latino,Midwest,Medicare,0.543,46.5,6.4,107.0,72.0,152.0,76.0,0,1,0,0,0,2,6.1,-0.3,1.0,0,0,0,365.0,1,0,0
+SYN-PT-000000596,NON_GLP1_INITIATOR,0,2019-09-13,DPP-4 inhibitor,61,Male,White,Not Hispanic or Latino,South,Medicare,0.625,27.1,7.1,117.0,78.0,118.0,80.0,0,0,0,0,0,2,7.7,0.6,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000597,GLP1_INITIATOR,1,2019-04-07,GLP-1 receptor agonist,38,Male,Black,Not Hispanic or Latino,South,Commercial,0.377,34.5,6.8,70.0,82.0,112.0,64.0,0,1,0,0,0,6,7.1,0.3,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000604,GLP1_INITIATOR,1,2019-11-12,GLP-1 receptor agonist,62,Female,White,Hispanic or Latino,South,Medicare,0.77,42.7,9.3,99.0,63.0,141.0,68.0,1,1,0,0,1,3,,,,0,0,1,75.0,0,0,1
+SYN-PT-000000605,NON_GLP1_INITIATOR,0,2019-08-12,Insulin,48,Male,White,Not Hispanic or Latino,West,Commercial,0.646,32.4,9.7,62.0,85.0,113.0,71.0,0,1,0,0,0,4,,,,0,0,1,177.0,0,1,1
+SYN-PT-000000614,NON_GLP1_INITIATOR,0,2019-10-05,Metformin,68,Male,White,Unknown,West,Commercial,0.391,28.7,7.3,118.0,95.0,150.0,79.0,0,0,0,0,0,3,7.2,-0.1,0.0,1,0,0,365.0,1,0,0
+SYN-PT-000000615,NON_GLP1_INITIATOR,0,2020-02-16,Sulfonylurea,36,Male,Unknown,Not Hispanic or Latino,South,Medicare,0.443,26.7,8.1,98.0,96.0,107.0,88.0,0,0,0,0,0,4,7.4,-0.7,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000617,NON_GLP1_INITIATOR,0,2019-04-14,Metformin,48,Female,White,Not Hispanic or Latino,South,Commercial,0.42,28.8,6.0,102.0,88.0,129.0,86.0,0,0,0,0,0,3,7.1,1.1,0.0,0,0,0,365.0,1,0,0
+SYN-PT-000000622,NON_GLP1_INITIATOR,0,2019-12-05,SGLT2 inhibitor,44,Male,Other / Multiracial,Not Hispanic or Latino,Midwest,Medicare,0.549,25.6,8.9,86.0,93.0,119.0,81.0,0,0,0,0,0,1,,,,0,0,0,365.0,1,0,1

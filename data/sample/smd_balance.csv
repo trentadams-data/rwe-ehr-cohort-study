@@ -1,0 +1,14 @@
+variable,before,after
+age_at_index,0.161,0.009
+baseline_bmi,0.341,0.009
+baseline_hba1c,0.253,0.008
+baseline_ldl,0.025,0.0
+baseline_egfr,0.048,0.004
+baseline_sbp,0.001,0.003
+socioeconomic_risk_score,0.008,0.001
+baseline_encounter_count,0.053,0.001
+comorbid_hypertension,0.017,0.007
+comorbid_obesity,0.431,0.012
+comorbid_ckd,0.031,0.003
+comorbid_cvd,0.085,0.001
+comorbid_depression,0.007,0.0

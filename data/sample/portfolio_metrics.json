@@ -1,0 +1,464 @@
+{
+  "headline": {
+    "synthetic_patient_count": 50000,
+    "final_analytic_cohort": 15710,
+    "glp1_group_count": 5813,
+    "comparator_group_count": 9897,
+    "primary_outcome": "12-month change in HbA1c (%)",
+    "adjusted_hba1c_difference": -0.208,
+    "hospitalization_rate_glp1": 8.4,
+    "hospitalization_rate_comparator": 9.7,
+    "data_quality_issues_detected": 404
+  },
+  "outcomes": {
+    "unadjusted_hba1c_diff": -0.372,
+    "adjusted_hba1c_diff_ols": -0.208,
+    "adjusted_hba1c_diff_ols_ci": [
+      -0.242,
+      -0.173
+    ],
+    "adjusted_hba1c_diff_ipw": -0.208,
+    "adjusted_hba1c_diff_ipw_ci": [
+      -0.246,
+      -0.17
+    ],
+    "n_complete_case": 10803,
+    "achieved_under_7_glp1": 34.6,
+    "achieved_under_7_comparator": 31.5,
+    "ed_rate_glp1": 13.9,
+    "ed_rate_comparator": 14.4,
+    "discontinuation_glp1": 42.9,
+    "discontinuation_comparator": 34.9
+  },
+  "cohort_attrition": [
+    {
+      "step": "source_population",
+      "count": 50000
+    },
+    {
+      "step": "adults_18plus",
+      "count": 46504
+    },
+    {
+      "step": "new_t2dm",
+      "count": 21028
+    },
+    {
+      "step": "exclude_t1dm",
+      "count": 20427
+    },
+    {
+      "step": "has_index_medication",
+      "count": 16695
+    },
+    {
+      "step": "new_user",
+      "count": 15710
+    },
+    {
+      "step": "final_analytic_cohort",
+      "count": 15710
+    }
+  ],
+  "baseline_characteristics": [
+    {
+      "variable": "Age at index (years)",
+      "key": "age_at_index",
+      "type": "continuous",
+      "glp1": 56.67,
+      "comparator": 58.59,
+      "smd": -0.161
+    },
+    {
+      "variable": "Baseline BMI (kg/m2)",
+      "key": "baseline_bmi",
+      "type": "continuous",
+      "glp1": 32.8,
+      "comparator": 30.81,
+      "smd": 0.343
+    },
+    {
+      "variable": "Baseline HbA1c (%)",
+      "key": "baseline_hba1c",
+      "type": "continuous",
+      "glp1": 8.09,
+      "comparator": 7.78,
+      "smd": 0.254
+    },
+    {
+      "variable": "Baseline LDL (mg/dL)",
+      "key": "baseline_ldl",
+      "type": "continuous",
+      "glp1": 105.04,
+      "comparator": 104.3,
+      "smd": 0.025
+    },
+    {
+      "variable": "Baseline eGFR",
+      "key": "baseline_egfr",
+      "type": "continuous",
+      "glp1": 86.67,
+      "comparator": 85.82,
+      "smd": 0.048
+    },
+    {
+      "variable": "Baseline SBP (mmHg)",
+      "key": "baseline_sbp",
+      "type": "continuous",
+      "glp1": 130.28,
+      "comparator": 130.27,
+      "smd": 0.001
+    },
+    {
+      "variable": "Socioeconomic risk score",
+      "key": "socioeconomic_risk_score",
+      "type": "continuous",
+      "glp1": 0.5,
+      "comparator": 0.5,
+      "smd": 0.008
+    },
+    {
+      "variable": "Baseline encounters (n)",
+      "key": "baseline_encounter_count",
+      "type": "continuous",
+      "glp1": 3.02,
+      "comparator": 2.93,
+      "smd": 0.053
+    },
+    {
+      "variable": "Hypertension (%)",
+      "key": "comorbid_hypertension",
+      "type": "binary",
+      "glp1": 30.6,
+      "comparator": 31.3,
+      "smd": -0.017
+    },
+    {
+      "variable": "Obesity (%)",
+      "key": "comorbid_obesity",
+      "type": "binary",
+      "glp1": 73.4,
+      "comparator": 53.1,
+      "smd": 0.431
+    },
+    {
+      "variable": "Chronic kidney disease (%)",
+      "key": "comorbid_ckd",
+      "type": "binary",
+      "glp1": 8.2,
+      "comparator": 7.4,
+      "smd": 0.031
+    },
+    {
+      "variable": "Cardiovascular disease (%)",
+      "key": "comorbid_cvd",
+      "type": "binary",
+      "glp1": 8.2,
+      "comparator": 6.0,
+      "smd": 0.085
+    },
+    {
+      "variable": "Depression (%)",
+      "key": "comorbid_depression",
+      "type": "binary",
+      "glp1": 14.0,
+      "comparator": 13.8,
+      "smd": 0.007
+    }
+  ],
+  "smd_balance": [
+    {
+      "variable": "age_at_index",
+      "before": 0.161,
+      "after": 0.009
+    },
+    {
+      "variable": "baseline_bmi",
+      "before": 0.341,
+      "after": 0.009
+    },
+    {
+      "variable": "baseline_hba1c",
+      "before": 0.253,
+      "after": 0.008
+    },
+    {
+      "variable": "baseline_ldl",
+      "before": 0.025,
+      "after": 0.0
+    },
+    {
+      "variable": "baseline_egfr",
+      "before": 0.048,
+      "after": 0.004
+    },
+    {
+      "variable": "baseline_sbp",
+      "before": 0.001,
+      "after": 0.003
+    },
+    {
+      "variable": "socioeconomic_risk_score",
+      "before": 0.008,
+      "after": 0.001
+    },
+    {
+      "variable": "baseline_encounter_count",
+      "before": 0.053,
+      "after": 0.001
+    },
+    {
+      "variable": "comorbid_hypertension",
+      "before": 0.017,
+      "after": 0.007
+    },
+    {
+      "variable": "comorbid_obesity",
+      "before": 0.431,
+      "after": 0.012
+    },
+    {
+      "variable": "comorbid_ckd",
+      "before": 0.031,
+      "after": 0.003
+    },
+    {
+      "variable": "comorbid_cvd",
+      "before": 0.085,
+      "after": 0.001
+    },
+    {
+      "variable": "comorbid_depression",
+      "before": 0.007,
+      "after": 0.0
+    }
+  ],
+  "balance": {
+    "max_smd_before": 0.431,
+    "max_smd_after": 0.012
+  },
+  "missingness": [
+    {
+      "variable": "Follow-up HbA1c",
+      "pct_missing": 30.7
+    },
+    {
+      "variable": "Baseline HbA1c",
+      "pct_missing": 0.7
+    },
+    {
+      "variable": "Baseline BMI",
+      "pct_missing": 1.1
+    },
+    {
+      "variable": "Lost to follow-up",
+      "pct_missing": 12.5
+    }
+  ],
+  "data_quality": [
+    {
+      "check_name": "duplicate_patient_rows",
+      "issue_count": 0,
+      "detail": "Patients appearing more than once in analysis_feature_table"
+    },
+    {
+      "check_name": "impossible_hba1c_value",
+      "issue_count": 202,
+      "detail": "HbA1c outside [2.0, 20.0] %"
+    },
+    {
+      "check_name": "impossible_egfr_value",
+      "issue_count": 0,
+      "detail": "eGFR <= 0"
+    },
+    {
+      "check_name": "out_of_range_bmi",
+      "issue_count": 202,
+      "detail": "BMI outside [10.0, 80.0] kg/m2"
+    },
+    {
+      "check_name": "missing_exposure_group",
+      "issue_count": 0,
+      "detail": "Cohort rows with no exposure assignment"
+    },
+    {
+      "check_name": "missing_index_date",
+      "issue_count": 0,
+      "detail": "Cohort rows with no index date"
+    },
+    {
+      "check_name": "both_exposure_groups",
+      "issue_count": 0,
+      "detail": "Patients with more than one exposure group"
+    },
+    {
+      "check_name": "negative_followup_time",
+      "issue_count": 0,
+      "detail": "time_to_discontinuation_days < 0"
+    },
+    {
+      "check_name": "invalid_exposure_label",
+      "issue_count": 0,
+      "detail": "exposure_group not in expected set"
+    }
+  ],
+  "baseline_hba1c_hist": {
+    "centers": [
+      5.75,
+      6.25,
+      6.75,
+      7.25,
+      7.75,
+      8.25,
+      8.75,
+      9.25,
+      9.75,
+      10.25,
+      10.75,
+      11.25,
+      11.75,
+      12.25,
+      12.75,
+      13.25
+    ],
+    "glp1": [
+      0.101,
+      0.112,
+      0.165,
+      0.243,
+      0.312,
+      0.301,
+      0.269,
+      0.208,
+      0.136,
+      0.085,
+      0.039,
+      0.017,
+      0.007,
+      0.003,
+      0.0,
+      0.001
+    ],
+    "comparator": [
+      0.18,
+      0.146,
+      0.215,
+      0.29,
+      0.297,
+      0.28,
+      0.233,
+      0.167,
+      0.105,
+      0.052,
+      0.024,
+      0.008,
+      0.004,
+      0.001,
+      0.0,
+      0.0
+    ]
+  },
+  "propensity_hist": {
+    "centers": [
+      0.025,
+      0.075,
+      0.125,
+      0.175,
+      0.225,
+      0.275,
+      0.325,
+      0.375,
+      0.425,
+      0.475,
+      0.525,
+      0.575,
+      0.625,
+      0.675,
+      0.725,
+      0.775,
+      0.825,
+      0.875,
+      0.925,
+      0.975
+    ],
+    "glp1": [
+      0.0,
+      0.003,
+      0.206,
+      0.767,
+      1.356,
+      1.707,
+      2.216,
+      2.395,
+      2.746,
+      2.783,
+      2.742,
+      1.786,
+      0.95,
+      0.299,
+      0.041,
+      0.003,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "comparator": [
+      0.0,
+      0.014,
+      0.754,
+      2.296,
+      2.419,
+      2.71,
+      2.837,
+      2.425,
+      2.096,
+      1.766,
+      1.421,
+      0.808,
+      0.374,
+      0.061,
+      0.018,
+      0.002,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "sensitivity": [
+    {
+      "analysis": "Primary (complete-case, regression-adjusted)",
+      "adjusted_ols_diff": -0.208,
+      "adjusted_ols_ci": [
+        -0.242,
+        -0.173
+      ]
+    },
+    {
+      "analysis": "Exclude advanced CKD",
+      "adjusted_ols_diff": -0.205,
+      "adjusted_ols_ci": [
+        -0.241,
+        -0.169
+      ]
+    },
+    {
+      "analysis": "Stabilized IPW estimator",
+      "adjusted_ols_diff": -0.208,
+      "adjusted_ols_ci": [
+        -0.248,
+        -0.168
+      ]
+    }
+  ],
+  "methods_used": [
+    "SQL/Python cohort construction (new-user design)",
+    "Standardized mean differences",
+    "Multivariable linear regression adjustment",
+    "Propensity score estimation (logistic regression)",
+    "Inverse-probability-of-treatment weighting (IPW)",
+    "Complete-case and subgroup sensitivity analyses"
+  ],
+  "synthetic_data_disclaimer": "All data and results are synthetic, generated for a portfolio simulation. They contain no PHI, are not derived from Truveta or any proprietary EHR data, and are not clinical evidence or causal proof."
+}

@@ -1,0 +1,14 @@
+variable,key,type,glp1,comparator,smd
+Age at index (years),age_at_index,continuous,56.67,58.59,-0.161
+Baseline BMI (kg/m2),baseline_bmi,continuous,32.8,30.81,0.343
+Baseline HbA1c (%),baseline_hba1c,continuous,8.09,7.78,0.254
+Baseline LDL (mg/dL),baseline_ldl,continuous,105.04,104.3,0.025
+Baseline eGFR,baseline_egfr,continuous,86.67,85.82,0.048
+Baseline SBP (mmHg),baseline_sbp,continuous,130.28,130.27,0.001
+Socioeconomic risk score,socioeconomic_risk_score,continuous,0.5,0.5,0.008
+Baseline encounters (n),baseline_encounter_count,continuous,3.02,2.93,0.053
+Hypertension (%),comorbid_hypertension,binary,30.6,31.3,-0.017
+Obesity (%),comorbid_obesity,binary,73.4,53.1,0.431
+Chronic kidney disease (%),comorbid_ckd,binary,8.2,7.4,0.031
+Cardiovascular disease (%),comorbid_cvd,binary,8.2,6.0,0.085
+Depression (%),comorbid_depression,binary,14.0,13.8,0.007

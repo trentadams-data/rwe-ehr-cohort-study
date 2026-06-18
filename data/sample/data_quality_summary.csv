@@ -1,0 +1,10 @@
+check_name,issue_count,detail
+duplicate_patient_rows,0,Patients appearing more than once in analysis_feature_table
+impossible_hba1c_value,202,"HbA1c outside [2.0, 20.0] %"
+impossible_egfr_value,0,eGFR <= 0
+out_of_range_bmi,202,"BMI outside [10.0, 80.0] kg/m2"
+missing_exposure_group,0,Cohort rows with no exposure assignment
+missing_index_date,0,Cohort rows with no index date
+both_exposure_groups,0,Patients with more than one exposure group
+negative_followup_time,0,time_to_discontinuation_days < 0
+invalid_exposure_label,0,exposure_group not in expected set

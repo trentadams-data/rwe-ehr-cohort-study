@@ -1,0 +1,19 @@
+# Core analysis stack for the synthetic RWE / EHR cohort study.
+# Pinned to lower bounds that are widely available; newer versions are fine.
+
+# Data handling
+pandas>=2.0
+numpy>=1.24
+pyarrow>=12.0          # Parquet read/write for Azure-scale outputs
+
+# Statistics / modeling
+scipy>=1.10
+statsmodels>=0.14      # regression-adjusted and weighted outcome models
+scikit-learn>=1.3      # propensity score estimation
+
+# Visualization (matplotlib only — seaborn intentionally not used)
+matplotlib>=3.7
+
+# Notebook execution / authoring
+nbformat>=5.7
+jupyter>=1.0

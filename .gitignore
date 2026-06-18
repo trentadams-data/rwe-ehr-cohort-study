@@ -1,0 +1,41 @@
+# ---------------------------------------------------------------------------
+# Synthetic RWE / EHR cohort study — ignore rules
+# ---------------------------------------------------------------------------
+# Large generated datasets must NOT be committed. The generator is reproducible
+# from a seed, so the data itself is disposable. Only a small curated sample is
+# tracked (see data/sample/, which is force-added).
+
+# Generated data zones
+data/raw/
+data/processed/
+data/curated/
+data/analytics/
+
+# ...but keep the small, intentionally-tiny sample committed
+!data/sample/
+!data/sample/**
+
+# Generated metadata that pairs with large data
+*_metadata.json
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Large columnar/flat files anywhere (safety net) — sample dir is excepted above
+*.parquet
+*.csv
+!data/sample/**
