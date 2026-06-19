@@ -4,7 +4,7 @@
 **Scope:** synthetic data project (`analytics-projects/rwe-ehr-cohort-study`) +
 portfolio website case study page.
 
-> Synthetic data only. No PHI, no real patient records, no proprietary/Truveta data.
+> Synthetic data only. No PHI, no real patient records, no proprietary EHR data.
 
 ## Pass / fail checklist
 
@@ -14,7 +14,7 @@ portfolio website case study page.
 | 2 | No PHI | ✅ Pass | Synthetic IDs (`SYN-PT-*`); no names/MRN/SSN/address/email/phone |
 | 3 | No secrets in repo | ✅ Pass | Only placeholder values; `.env` git-ignored |
 | 4 | No real credentials | ✅ Pass | Azure docs use fake account/endpoint names; recommend Entra ID |
-| 5 | No claim of using Truveta data | ✅ Pass | Disclaimers explicitly state "not Truveta" |
+| 5 | No claim of using named/proprietary data | ✅ Pass | Disclaimers state synthetic data only |
 | 6 | No claim of proprietary customer data | ✅ Pass | Stated synthetic throughout |
 | 7 | Synthetic disclaimers visible | ✅ Pass | README, every doc, the website page, generated data README |
 | 8 | Case study page professional | ✅ Pass | 16 sections, live charts, KPI cards, tables |

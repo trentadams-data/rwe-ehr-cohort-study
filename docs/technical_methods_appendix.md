@@ -1,6 +1,6 @@
 # Technical Methods Appendix
 
-> **Synthetic data notice.** This appendix documents methods applied to **synthetic EHR data only**. The data contain **no PHI**, no real patient records, no proprietary or Truveta data, and no confidential customer information. Results are produced by a reproducible synthetic-data simulation, are **illustrative only**, and are **not causal proof**. Observational language ("associated with", "after adjustment", "observed") is used throughout by design.
+> **Synthetic data notice.** This appendix documents methods applied to **synthetic EHR data only**. The data contain **no PHI**, no real patient records, no proprietary EHR data, and no confidential customer information. Results are produced by a reproducible synthetic-data simulation, are **illustrative only**, and are **not causal proof**. Observational language ("associated with", "after adjustment", "observed") is used throughout by design.
 
 ---
 

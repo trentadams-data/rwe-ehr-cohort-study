@@ -460,5 +460,5 @@
     "Inverse-probability-of-treatment weighting (IPW)",
     "Complete-case and subgroup sensitivity analyses"
   ],
-  "synthetic_data_disclaimer": "All data and results are synthetic, generated for a portfolio simulation. They contain no PHI, are not derived from Truveta or any proprietary EHR data, and are not clinical evidence or causal proof."
+  "synthetic_data_disclaimer": "All data and results are synthetic, generated for a portfolio simulation. They contain no PHI, are not derived from any proprietary EHR data, and are not clinical evidence or causal proof."
 }

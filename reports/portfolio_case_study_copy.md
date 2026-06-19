@@ -1,6 +1,6 @@
 # Case Study: Cloud-Scale Real-World Evidence Cohort Study Using Synthetic EHR Data
 
-> **Synthetic data notice.** This project was built end-to-end on **synthetic EHR data only**. It contains **no PHI**, no real patient records, no proprietary or Truveta data, and no confidential customer information. All results come from a reproducible simulation, are **illustrative only**, and are **not causal proof**.
+> **Synthetic data notice.** This project was built end-to-end on **synthetic EHR data only**. It contains **no PHI**, no real patient records, no proprietary EHR data, and no confidential customer information. All results come from a reproducible simulation, are **illustrative only**, and are **not causal proof**.
 
 ---
 

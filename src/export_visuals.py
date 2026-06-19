@@ -22,7 +22,7 @@ LANGUAGE: results are described with careful observational language
 ("associated with", "after adjustment", "observed"). This is a SYNTHETIC data
 simulation and is NOT causal proof.
 
-SYNTHETIC DATA ONLY — no PHI, no real patients, not Truveta.
+SYNTHETIC DATA ONLY — no PHI, no real patients, no proprietary EHR data.
 
 Example
 -------
@@ -577,7 +577,7 @@ def main(argv=None):
         ],
         "synthetic_data_disclaimer": (
             "All data and results are synthetic, generated for a portfolio simulation. "
-            "They contain no PHI, are not derived from Truveta or any proprietary EHR data, "
+            "They contain no PHI, are not derived from any proprietary EHR data, "
             "and are not clinical evidence or causal proof."),
     }
 

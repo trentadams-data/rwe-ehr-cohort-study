@@ -1,6 +1,6 @@
 # From Research Question to Cohort Analysis: A Practical Guide for Real-World Evidence Studies Using EHR Data
 
-> **Synthetic data notice.** This guide is illustrated with a **synthetic EHR** study. It uses **synthetic data only** — **no PHI**, no real patient records, no proprietary or Truveta data, and no confidential customer information. Example numbers are from a reproducible simulation; they are **illustrative only and not causal proof**.
+> **Synthetic data notice.** This guide is illustrated with a **synthetic EHR** study. It uses **synthetic data only** — **no PHI**, no real patient records, no proprietary EHR data, and no confidential customer information. Example numbers are from a reproducible simulation; they are **illustrative only and not causal proof**.
 
 This guide walks a partner team through the practical decisions behind a sound real-world evidence (RWE) cohort study. It is written to be reusable: each section gives a principle, a "how to decide," and a worked example from our synthetic T2DM / GLP-1 study.
 

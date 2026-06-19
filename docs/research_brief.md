@@ -1,6 +1,6 @@
 # Research Brief: Cloud-Scale Real-World Evidence Cohort Study Using Synthetic EHR Data
 
-> **Synthetic data notice.** This project uses **synthetic electronic health record (EHR) data only**. It contains **no PHI**, no real patient records, no proprietary or Truveta data, and no confidential customer information. All numbers below are produced by a reproducible synthetic-data simulation and are **illustrative only — they are not causal proof** and must not be interpreted as clinical evidence.
+> **Synthetic data notice.** This project uses **synthetic electronic health record (EHR) data only**. It contains **no PHI**, no real patient records, no proprietary EHR data, and no confidential customer information. All numbers below are produced by a reproducible synthetic-data simulation and are **illustrative only — they are not causal proof** and must not be interpreted as clinical evidence.
 
 ---
 

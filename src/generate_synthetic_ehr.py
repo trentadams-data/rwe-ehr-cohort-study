@@ -16,7 +16,7 @@ SYNTHETIC DATA ONLY
 -------------------
 Every value produced here is fabricated by code. There is **no** protected
 health information (PHI): no real names, addresses, MRNs, phone numbers, emails,
-SSNs, or real identities. This is not real patient data and is not Truveta or any
+SSNs, or real identities. This is not real patient data and is not from any
 proprietary EHR data. Outputs are illustrative only and are not clinical
 evidence.
 

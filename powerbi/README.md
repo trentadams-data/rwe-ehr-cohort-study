@@ -11,7 +11,7 @@ exports (PNG + small JSON/CSV), and Power BI is opened for live demos only.
 > Every value rendered in this report is **synthetic**, generated
 > programmatically for a portfolio simulation. There are **no real patients**
 > and **no protected health information (PHI)** — no names, MRNs, addresses, or
-> real identities. This project uses **no Truveta data**, no proprietary EHR
+> real identities. This project uses **no proprietary EHR**
 > dataset, and no confidential customer information. The results are
 > clinically *plausible* and internally consistent but are **illustrative
 > only** — not clinical evidence, not benchmarks, and not causal proof.
@@ -310,5 +310,5 @@ only for the rare live-lake demo and torn down immediately after.
 
 ---
 
-*Synthetic data only — not for clinical use. No PHI. No proprietary or Truveta
+*Synthetic data only — not for clinical use. No PHI. No proprietary EHR
 data.*

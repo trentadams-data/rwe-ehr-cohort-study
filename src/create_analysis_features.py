@@ -12,7 +12,7 @@ rebuild it from the fact tables (eligibility -> index/exposure -> baseline
 covariates -> follow-up outcomes). That both demonstrates the cohort logic and
 serves as a cross-check on the generator.
 
-SYNTHETIC DATA ONLY — no PHI, no real patients, not Truveta or any proprietary
+SYNTHETIC DATA ONLY — no PHI, no real patients, not from any proprietary
 EHR data.
 
 Example

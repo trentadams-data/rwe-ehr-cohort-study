@@ -15,7 +15,7 @@ by [`src/generate_synthetic_ehr.py`](src/generate_synthetic_ehr.py).
 - **No real patient data** of any kind is used.
 - **No protected health information (PHI)** is present or produced — no real
   names, addresses, MRNs, phone numbers, emails, SSNs, or real identities.
-- This project does **not** use Truveta data, any proprietary EHR dataset, or
+- This project does **not** use any proprietary EHR dataset, or
   any confidential customer information.
 - The figures are designed to be clinically *plausible* and internally
   consistent, but they are **illustrative only** and are **not** clinical

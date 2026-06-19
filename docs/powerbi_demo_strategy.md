@@ -6,7 +6,7 @@ is intentionally decoupled from live cloud compute. The full report design and
 example DAX live in [`../powerbi/README.md`](../powerbi/README.md).
 
 > **Synthetic data only.** Every figure here is generated programmatically for a
-> portfolio simulation. There is no PHI, no real patients, and no Truveta or
+> portfolio simulation. There is no PHI, no real patients, and no
 > other proprietary data. Results are illustrative, not clinical evidence.
 
 ---
@@ -90,5 +90,5 @@ pointed at live compute — refresh is an explicit, demo-scoped action.
 
 ---
 
-*Synthetic data only — not for clinical use. No PHI. No proprietary or Truveta
+*Synthetic data only — not for clinical use. No PHI. No proprietary EHR
 data.*
